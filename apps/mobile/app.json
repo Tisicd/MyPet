@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "City Pet",
+    "slug": "city-pet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "citypet",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.argnix.citypet"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f172a"
+      },
+      "package": "com.argnix.citypet"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "City Pet usa tu ubicación para mostrar negocios pet-friendly cercanos."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
